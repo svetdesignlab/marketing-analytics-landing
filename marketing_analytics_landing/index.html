@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0b">
+  <meta name="description" content="Единое пространство для анализа маркетинга, планирования рекламы и оценки эффективности кампаний.">
+  <title>МЕТРИКА — аналитика маркетинга без хаоса</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="МЕТРИКА — на главную">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>метрика<span class="brand-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav">
+      <a href="#features">Возможности</a>
+      <a href="#how">Как это работает</a>
+      <a href="#analytics">Аналитика</a>
+      <a href="#plans">Тарифы</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="login-link" href="#contact">Войти</a>
+      <a class="button button-small button-outline" href="#contact">Попробовать бесплатно <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> Единое пространство для маркетинга</div>
+        <h1>Маркетинг под<br>контролем. <span>Результат</span><br>в цифрах.</h1>
+        <p class="hero-lead">Планируйте рекламные кампании, управляйте бюджетами и оценивайте эффективность продвижения в одном понятном пространстве.</p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Начать работу <span>↗</span></a>
+          <a class="button button-quiet" href="#analytics"><span class="play-icon">▶</span> Посмотреть платформу</a>
+        </div>
+
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>А</span><span>М</span><span>И</span><span>+</span></div>
+          <div>
+            <strong>Всё важное — в одном месте</strong>
+            <small>От первого плана до итогового отчёта</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="dashboard-window">
+          <div class="window-top">
+            <div class="window-brand"><span class="mini-mark">м.</span> Рабочее пространство</div>
+            <div class="window-user"><span class="status-dot"></span> Демонстрационные данные <b>С</b></div>
+          </div>
+
+          <div class="dashboard-body">
+            <aside class="dash-sidebar">
+              <div class="side-item active"><span>▦</span> Обзор</div>
+              <div class="side-item"><span>◫</span> Кампании</div>
+              <div class="side-item"><span>⌁</span> Аналитика</div>
+              <div class="side-item"><span>▤</span> Медиаплан</div>
+              <div class="side-item"><span>◇</span> Креативы</div>
+              <div class="side-item"><span>☷</span> Отчёты</div>
+              <div class="side-bottom">Настройки</div>
+            </aside>
+
+            <div class="dash-main">
+              <div class="dash-heading">
+                <div>
+                  <small>СВОДКА ПРОЕКТА</small>
+                  <h3>Общая эффективность</h3>
+                </div>
+                <span class="period-select">Последние 30 дней⌄</span>
+              </div>
+
+              <div class="metric-grid">
+                <div class="metric-card"><small>Расходы</small><strong>248 600 ₽</strong><em>↗ 12,8%</em></div>
+                <div class="metric-card"><small>Переходы</small><strong>18 420</strong><em>↗ 8,4%</em></div>
+                <div class="metric-card"><small>Заявки</small><strong>684</strong><em>↗ 16,2%</em></div>
+              </div>
+
+              <div class="chart-card">
+                <div class="chart-title">
+                  <div><small>ДИНАМИКА ПОКАЗАТЕЛЕЙ</small><b>Результаты кампаний</b></div>
+                  <span>За месяц⌄</span>
+                </div>
+                <div class="chart-legend">
+                  <span><i></i> Переходы</span>
+                  <span><i></i> Заявки</span>
+                </div>
+                <svg class="chart" viewBox="0 0 560 170" role="img" aria-label="Демонстрационный график динамики результатов">
+                  <defs>
+                    <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
+                      <stop offset="0" stop-color="#55dba0" stop-opacity=".24"/>
+                      <stop offset="1" stop-color="#55dba0" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <g class="grid-lines">
+                    <path d="M0 25H560M0 65H560M0 105H560M0 145H560"/>
+                  </g>
+                  <path class="chart-area" d="M0 119 C35 108 42 96 78 102 S130 84 158 91 S205 65 236 77 S285 56 315 64 S365 43 394 55 S438 30 472 43 S520 18 560 25 L560 160 L0 160Z"/>
+                  <path class="chart-line" d="M0 119 C35 108 42 96 78 102 S130 84 158 91 S205 65 236 77 S285 56 315 64 S365 43 394 55 S438 30 472 43 S520 18 560 25"/>
+                  <path class="chart-line secondary-line" d="M0 143 C40 139 45 129 78 135 S130 117 158 128 S205 110 236 119 S285 96 315 107 S365 91 394 100 S438 79 472 89 S520 72 560 79"/>
+                  <g class="chart-labels">
+                    <text x="0" y="168">1 июн.</text>
+                    <text x="130" y="168">7 июн.</text>
+                    <text x="265" y="168">14 июн.</text>
+                    <text x="400" y="168">21 июн.</text>
+                    <text x="520" y="168">30 июн.</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="campaign-row">
+                <div>
+                  <span class="campaign-icon">↗</span>
+                  <span><b>Летняя коллекция</b><small>Рекламная кампания</small></span>
+                </div>
+                <strong>Активна</strong>
+                <span class="campaign-result">214 заявок</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-note">
+          <span class="note-icon">↗</span>
+          <div><b>Эффективность растёт</b><small>Стоимость заявки снизилась на 18%</small></div>
+        </div>
+        <div class="floating-orb orb-one"></div>
+        <div class="floating-orb orb-two"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap">
+      <p>Всё, что нужно для уверенных маркетинговых решений</p>
+      <div class="trust-items">
+        <span>ПЛАНИРОВАНИЕ</span><i></i>
+        <span>АНАЛИТИКА</span><i></i>
+        <span>ОПТИМИЗАЦИЯ</span><i></i>
+        <span>ОТЧЁТНОСТЬ</span>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="features">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Возможности платформы</div>
+          <h2>Вся картина маркетинга.<br><span>Без разрозненных таблиц.</span></h2>
+        </div>
+        <p>Соберите рабочие процессы в единую систему: от постановки задачи и распределения бюджета до оценки результата.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card feature-large">
+          <div class="feature-icon">▤</div>
+          <div class="feature-text">
+            <h3>Планируйте с опорой на цифры</h3>
+            <p>Создавайте медиапланы, распределяйте рекламный бюджет и рассчитывайте ожидаемые показатели до запуска кампании.</p>
+            <a href="#how">Подробнее <span>↗</span></a>
+          </div>
+          <div class="mini-plan">
+            <div class="mini-plan-head"><b>Медиаплан проекта</b><span>Июль 2026</span></div>
+            <div class="plan-total"><small>Запланированный бюджет</small><strong>180 000 ₽</strong></div>
+            <div class="plan-bars">
+              <i style="height:45%"></i><i style="height:70%"></i><i style="height:56%"></i><i style="height:88%"></i><i style="height:63%"></i><i style="height:100%"></i><i style="height:76%"></i>
+            </div>
+            <div class="plan-months"><span>1 нед.</span><span>2 нед.</span><span>3 нед.</span><span>4 нед.</span></div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">⌁</div>
+          <h3>Анализируйте эффективность</h3>
+          <p>Сравнивайте кампании, отслеживайте динамику ключевых показателей и находите точки роста.</p>
+          <div class="sparkline">
+            <svg viewBox="0 0 250 55"><path d="M0 43 C25 40 25 22 52 29 S82 43 104 25 S139 28 157 14 S190 28 208 10 S232 15 250 3"/></svg>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">◇</div>
+          <h3>Работайте с креативами</h3>
+          <p>Храните рекламные материалы, идеи и варианты объявлений в удобной библиотеке проектов.</p>
+          <div class="creative-preview">
+            <span class="creative-tile tile-a">ИДЕЯ<br><b>01</b></span>
+            <span class="creative-tile tile-b">ТЕСТ<br><b>02</b></span>
+            <span class="creative-tile tile-c">РОСТ<br><b>03</b></span>
+          </div>
+        </article>
+
+        <article class="feature-card feature-wide">
+          <div class="feature-icon">▦</div>
+          <div>
+            <h3>Держите задачи и сроки под контролем</h3>
+            <p>Планируйте работу по проектам, фиксируйте договорённости и отслеживайте выполнение задач.</p>
+            <a href="#how">Подробнее <span>↗</span></a>
+          </div>
+          <div class="task-preview">
+            <div><span class="task-check">✓</span> Подготовить гипотезы <small>Готово</small></div>
+            <div><span class="task-check">✓</span> Согласовать креативы <small>Готово</small></div>
+            <div><span class="task-pending"></span> Проверить результаты <small>В работе</small></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase section" id="analytics">
+      <div class="section-wrap showcase-inner">
+        <div class="showcase-copy">
+          <div class="eyebrow">Понятная аналитика</div>
+          <h2>Не просто цифры.<br><span>Понимание, что делать дальше.</span></h2>
+          <p>Смотрите на результаты целиком и в деталях. Сравнивайте периоды, оценивайте стоимость привлечения и принимайте решения на основе данных.</p>
+          <ul class="check-list">
+            <li>Ключевые показатели на одном экране</li>
+            <li>Сравнение кампаний и периодов</li>
+            <li>Наглядная динамика расходов и результатов</li>
+          </ul>
+          <a class="button button-primary" href="#contact">Оценить возможности <span>↗</span></a>
+        </div>
+
+        <div class="analytics-card">
+          <div class="analytics-top">
+            <div><small>АНАЛИТИКА ПРОЕКТА</small><h3>Эффективность продвижения</h3></div>
+            <span class="live-label"><i></i> Обзор</span>
+          </div>
+          <div class="analytics-kpis">
+            <div><small>Стоимость заявки</small><b>364 ₽</b><em>−18,4%</em></div>
+            <div><small>Конверсия</small><b>4,82%</b><em>+0,9 п.п.</em></div>
+            <div><small>Окупаемость</small><b>286%</b><em>+12,6%</em></div>
+          </div>
+          <div class="bars-chart">
+            <div class="bars-head"><b>Расходы и заявки</b><span>По неделям</span></div>
+            <div class="bar-area">
+              <div class="bar-group"><i style="height:50%"></i><i style="height:30%"></i><small>1 нед.</small></div>
+              <div class="bar-group"><i style="height:65%"></i><i style="height:44%"></i><small>2 нед.</small></div>
+              <div class="bar-group"><i style="height:56%"></i><i style="height:40%"></i><small>3 нед.</small></div>
+              <div class="bar-group"><i style="height:84%"></i><i style="height:59%"></i><small>4 нед.</small></div>
+              <div class="bar-group"><i style="height:73%"></i><i style="height:53%"></i><small>5 нед.</small></div>
+              <div class="bar-group"><i style="height:100%"></i><i style="height:72%"></i><small>6 нед.</small></div>
+            </div>
+            <div class="bar-legend"><span><i></i> Расходы</span><span><i></i> Заявки</span></div>
+          </div>
+          <div class="insight">
+            <span>✦</span>
+            <div><b>Что важно заметить</b><small>Количество заявок растёт быстрее рекламных расходов.</small></div>
+            <span class="insight-arrow">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="how">
+      <div class="center-heading">
+        <div class="eyebrow">Простой рабочий процесс</div>
+        <h2>От задачи до результата —<br><span>в понятной последовательности.</span></h2>
+        <p>Платформа помогает не терять детали и видеть, как отдельные действия складываются в общую картину.</p>
+      </div>
+      <div class="steps">
+        <article><span class="step-number">01</span><div class="step-icon">＋</div><h3>Создайте проект</h3><p>Добавьте клиента, укажите задачу, цель продвижения и исходные данные.</p></article>
+        <article><span class="step-number">02</span><div class="step-icon">▤</div><h3>Составьте план</h3><p>Распределите бюджет, зафиксируйте гипотезы и определите ожидаемые показатели.</p></article>
+        <article><span class="step-number">03</span><div class="step-icon">⌁</div><h3>Оцените результат</h3><p>Сопоставьте план с фактическими данными и определите следующие действия.</p></article>
+      </div>
+    </section>
+
+    <section class="quote-section section-wrap">
+      <div class="quote-mark">“</div>
+      <blockquote>Хороший маркетинг начинается не с догадок, а с <span>понимания цифр.</span></blockquote>
+      <p>МЕТРИКА помогает видеть взаимосвязи, замечать изменения и увереннее управлять продвижением.</p>
+    </section>
+
+    <section class="section section-wrap plans-section" id="plans">
+      <div class="section-heading">
+        <div><div class="eyebrow">Для вашей работы</div><h2>Больше ясности.<br><span>Меньше рутины.</span></h2></div>
+        <p>Начните с основных инструментов и выберите подходящий формат работы, когда будете готовы.</p>
+      </div>
+      <div class="benefit-grid">
+        <div><span>01</span><b>Единая система</b><p>Проекты, планы, показатели и отчёты связаны между собой.</p></div>
+        <div><span>02</span><b>Прозрачные решения</b><p>Данные помогают объяснять результаты и обосновывать действия.</p></div>
+        <div><span>03</span><b>Порядок в работе</b><p>Задачи и материалы не теряются в разных сервисах и файлах.</p></div>
+      </div>
+    </section>
+
+    <section class="faq-section section" id="faq">
+      <div class="section-wrap faq-layout">
+        <div>
+          <div class="eyebrow">Вопросы и ответы</div>
+          <h2>О платформе<br><span>коротко и по делу.</span></h2>
+          <p>Собрали ответы на основные вопросы о возможностях и принципах работы.</p>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Для кого создана платформа?<span>＋</span></summary>
+            <p>Для маркетологов, специалистов по рекламе, фрилансеров и команд, которым важно планировать продвижение и оценивать его эффективность.</p>
+          </details>
+          <details>
+            <summary>Можно ли вести несколько проектов?<span>＋</span></summary>
+            <p>Концепция платформы предусматривает работу с несколькими клиентскими и внутренними проектами в едином пространстве.</p>
+          </details>
+          <details>
+            <summary>Какие показатели можно анализировать?<span>＋</span></summary>
+            <p>Расходы, показы, охват, переходы, клики, CTR, CPC, CPM, заявки, конверсии и стоимость привлечения — в зависимости от доступных исходных данных.</p>
+          </details>
+          <details>
+            <summary>Нужно ли быть аналитиком, чтобы разобраться?<span>＋</span></summary>
+            <p>Нет. Интерфейс проектируется так, чтобы основные показатели и взаимосвязи были понятны специалисту без сложной настройки.</p>
+          </details>
+          <details>
+            <summary>Можно ли использовать платформу для отчётов клиентам?<span>＋</span></summary>
+            <p>Да, среди предусмотренных направлений — подготовка сводок и отчётных материалов по результатам проектов.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-wrap" id="contact">
+      <div class="cta-glow"></div>
+      <div class="eyebrow"><span class="pulse"></span> Управляйте маркетингом осознанно</div>
+      <h2>Пусть за каждым<br>решением <span>стоят данные.</span></h2>
+      <p>Соберите маркетинговую работу в единую систему и сосредоточьтесь на том, что действительно влияет на результат.</p>
+      <a class="button button-primary" href="mailto:hello@metrika.example">Обсудить запуск <span>↗</span></a>
+      <small>МЕТРИКА — аналитика, которая помогает видеть больше.</small>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>метрика<span class="brand-dot">.</span></span>
+    </a>
+    <p>Единое пространство для планирования<br>и анализа маркетинга.</p>
+    <div class="footer-links">
+      <a href="#features">Возможности</a>
+      <a href="#analytics">Аналитика</a>
+      <a href="#plans">Условия</a>
+      <a href="#faq">Вопросы</a>
+    </div>
+    <span class="copyright">© 2026 МЕТРИКА. Все права защищены.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
